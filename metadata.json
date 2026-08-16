@@ -1,0 +1,6 @@
+{
+  "name": "Shadows of the Pagoda (ស្រមោលនៅវត្ត)",
+  "description": "A 3D first-person Cambodian psychological horror game where you investigate the mysterious disappearance of your sister Sreyneang in an eerie rural village and ancient haunted pagoda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

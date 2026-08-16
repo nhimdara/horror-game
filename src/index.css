@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@keyframes title-breathe {
+  0%, 100% { transform: scale(1.02); filter: saturate(.82) brightness(.78); }
+  50% { transform: scale(1.045); filter: saturate(.92) brightness(.88); }
+}
+
+.title-key-art {
+  animation: title-breathe 18s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .title-key-art { animation: none; }
+}
