@@ -1,0 +1,12 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1786870475
+README.md::TextFile::-1::1786869598::0::1::::<><><>0<>0<><>::
+::res://scenes/::1786869469
+main.tscn::PackedScene::-1::1786869469::0::1::::<><><>0<>0<><>::res://scripts/main.gd<>res://scripts/world_builder.gd<>res://scripts/player.gd<>res://scripts/ghost.gd
+::res://scripts/::1786869582
+door.gd::GDScript::783363099214295512::1786869469::0::1::::<>AnimatableBody3D<><>0<>0<><>::
+game_state.gd::GDScript::7851424618244144986::1786869469::0::1::::<>Node<><>0<>0<><>::
+ghost.gd::GDScript::7777833185006835023::1786869531::0::1::::<>CharacterBody3D<><>0<>0<><>::
+main.gd::GDScript::7149330388594460970::1786869598::0::1::::<>Node3D<><>0<>0<><>::
+player.gd::GDScript::3510616828370596784::1786869504::0::1::::<>CharacterBody3D<><>0<>0<><>::
+world_builder.gd::GDScript::2556358736847544060::1786869615::0::1::::<>Node3D<><>0<>0<><>::

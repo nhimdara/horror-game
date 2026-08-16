@@ -1,18 +1,20 @@
-[gd_scene load_steps=5 format=3]
+[gd_scene format=3 uid="uid://dvvkao734e7dm"]
 
-[ext_resource type="Script" path="res://scripts/main.gd" id="1"]
-[ext_resource type="Script" path="res://scripts/world_builder.gd" id="2"]
-[ext_resource type="Script" path="res://scripts/player.gd" id="3"]
-[ext_resource type="Script" path="res://scripts/ghost.gd" id="4"]
+[ext_resource type="Script" uid="uid://c84gortvi3pqo" path="res://scripts/main.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcok4cjji2u1a" path="res://scripts/world_builder.gd" id="2"]
+[ext_resource type="Script" uid="uid://bqatl1jh8yxoi" path="res://scripts/player.gd" id="3"]
+[ext_resource type="Script" uid="uid://di2v1nj25kd8r" path="res://scripts/ghost.gd" id="4"]
 
-[node name="Main" type="Node3D"]
+[node name="Main" type="Node3D" unique_id=963783375]
 script = ExtResource("1")
-[node name="World" type="Node3D" parent="."]
-script = ExtResource("2")
-[node name="Player" type="CharacterBody3D" parent="."]
-position = Vector3(0, 1.1, 15)
-script = ExtResource("3")
-[node name="Ghost" type="CharacterBody3D" parent="."]
-position = Vector3(-10, 1, -8)
-script = ExtResource("4")
 
+[node name="World" type="Node3D" parent="." unique_id=852903848]
+script = ExtResource("2")
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=2123868339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 15)
+script = ExtResource("3")
+
+[node name="Ghost" type="CharacterBody3D" parent="." unique_id=2107476747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 1, -8)
+script = ExtResource("4")
